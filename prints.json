@@ -2,6 +2,54 @@
  "schema": 1,
  "prints": [
   {
+   "id": 1502131109,
+   "start": "2026-11-29T16:29:26Z",
+   "end": "2026-11-29T19:55:23Z",
+   "status": "finished",
+   "grams": 77.2,
+   "filaments": [
+    {
+     "color": "#D3C5A3",
+     "type": "PETG",
+     "grams": 77.2
+    }
+   ],
+   "printer": "P2S",
+   "title": "kokarda"
+  },
+  {
+   "id": 1501797299,
+   "start": "2026-11-29T15:09:07Z",
+   "end": "2026-11-29T15:56:49Z",
+   "status": "finished",
+   "grams": 10.1,
+   "filaments": [
+    {
+     "color": "#7D6556",
+     "type": "PLA",
+     "grams": 10.1
+    }
+   ],
+   "printer": "P2S",
+   "title": "15cm_plate_2"
+  },
+  {
+   "id": 1500489540,
+   "start": "2026-11-29T08:12:00Z",
+   "end": "2026-11-29T12:12:00Z",
+   "status": "finished",
+   "grams": 50.34,
+   "filaments": [
+    {
+     "color": "#6B7041",
+     "type": "PLA",
+     "grams": 50.34
+    }
+   ],
+   "printer": "P2S",
+   "title": "15cm_plate_1"
+  },
+  {
    "id": 1496135825,
    "start": "2026-11-28T06:26:11Z",
    "end": "2026-11-28T10:48:39Z",
