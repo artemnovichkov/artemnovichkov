@@ -2,6 +2,102 @@
  "schema": 1,
  "prints": [
   {
+   "id": 1506439613,
+   "start": "2026-11-30T16:46:06Z",
+   "end": "2026-11-30T16:58:25Z",
+   "status": "finished",
+   "grams": 1.2,
+   "filaments": [
+    {
+     "color": "#7D6556",
+     "type": "PLA",
+     "grams": 1.2
+    }
+   ],
+   "printer": "P2S",
+   "title": "Albero_alfo_multipart__plate_3"
+  },
+  {
+   "id": 1506268696,
+   "start": "2026-11-30T16:01:24Z",
+   "end": "2026-11-30T16:26:25Z",
+   "status": "finished",
+   "grams": 2.04,
+   "filaments": [
+    {
+     "color": "#6B7041",
+     "type": "PLA",
+     "grams": 2.04
+    }
+   ],
+   "printer": "P2S",
+   "title": "Albero_alfo_multipart__plate_2"
+  },
+  {
+   "id": 1506035262,
+   "start": "2026-11-30T14:58:18Z",
+   "end": "2026-11-30T15:56:51Z",
+   "status": "finished",
+   "grams": 7.38,
+   "filaments": [
+    {
+     "color": "#D3C5A3",
+     "type": "PETG",
+     "grams": 7.38
+    }
+   ],
+   "printer": "P2S",
+   "title": "Albero_alfo_multipart__plate_4"
+  },
+  {
+   "id": 1505964581,
+   "start": "2026-11-30T14:38:24Z",
+   "end": "2026-11-30T14:53:00Z",
+   "status": "failed",
+   "grams": 7.38,
+   "filaments": [
+    {
+     "color": "#D3C5A3",
+     "type": "PETG",
+     "grams": 7.38
+    }
+   ],
+   "printer": "P2S",
+   "title": "Albero_alfo_multipart__plate_4"
+  },
+  {
+   "id": 1504947141,
+   "start": "2026-11-30T08:16:56Z",
+   "end": "2026-11-30T10:53:31Z",
+   "status": "finished",
+   "grams": 51.74,
+   "filaments": [
+    {
+     "color": "#6B7041",
+     "type": "PLA",
+     "grams": 51.74
+    }
+   ],
+   "printer": "P2S",
+   "title": "Albero_alfo_multipart__plate_1"
+  },
+  {
+   "id": 1504753584,
+   "start": "2026-11-30T06:36:35Z",
+   "end": "2026-11-30T08:02:14Z",
+   "status": "finished",
+   "grams": 52.31,
+   "filaments": [
+    {
+     "color": "#CBC6B8",
+     "type": "PLA",
+     "grams": 52.31
+    }
+   ],
+   "printer": "P2S",
+   "title": "candlestickholdera1(2)"
+  },
+  {
    "id": 1502131109,
    "start": "2026-11-29T16:29:26Z",
    "end": "2026-11-29T19:55:23Z",
