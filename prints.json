@@ -2,6 +2,70 @@
  "schema": 1,
  "prints": [
   {
+   "id": 1513546371,
+   "start": "2026-12-02T09:57:26Z",
+   "end": "2026-12-02T13:23:24Z",
+   "status": "finished",
+   "grams": 77.2,
+   "filaments": [
+    {
+     "color": "#D3C5A3",
+     "type": "PETG",
+     "grams": 77.2
+    }
+   ],
+   "printer": "P2S",
+   "title": "kokarda(3)"
+  },
+  {
+   "id": 1513330892,
+   "start": "2026-12-02T08:19:12Z",
+   "end": "2026-12-02T08:39:09Z",
+   "status": "finished",
+   "grams": 2.52,
+   "filaments": [
+    {
+     "color": "#CBC6B8",
+     "type": "PLA",
+     "grams": 2.52
+    }
+   ],
+   "printer": "P2S",
+   "title": "Better profile - quick print x1.5_plate_3"
+  },
+  {
+   "id": 1513015565,
+   "start": "2026-12-02T05:43:02Z",
+   "end": "2026-12-02T06:39:51Z",
+   "status": "finished",
+   "grams": 20.25,
+   "filaments": [
+    {
+     "color": "#CBC6B8",
+     "type": "PLA",
+     "grams": 20.25
+    }
+   ],
+   "printer": "P2S",
+   "title": "Better profile - quick print x1.5_plate_2"
+  },
+  {
+   "id": 1510338242,
+   "start": "2026-12-01T15:28:44Z",
+   "end": "2026-12-01T21:34:46Z",
+   "status": "finished",
+   "grams": 117.44,
+   "filaments": [
+    {
+     "color": "#6B7041",
+     "type": "PLA",
+     "grams": 117.44
+    }
+   ],
+   "printer": "P2S",
+   "title": "Better profile - quick print x1.5_plate_1"
+  },
+  {
    "id": 1506439613,
    "start": "2026-11-30T16:46:06Z",
    "end": "2026-11-30T16:58:25Z",
