@@ -2,6 +2,38 @@
  "schema": 1,
  "prints": [
   {
+   "id": 1526365859,
+   "start": "2026-12-05T10:20:23Z",
+   "end": "2026-12-05T11:16:11Z",
+   "status": "finished",
+   "grams": 18.42,
+   "filaments": [
+    {
+     "color": "#F7F3F0",
+     "type": "PLA",
+     "grams": 18.42
+    }
+   ],
+   "printer": "P2S",
+   "title": "Christmas Tree Ornament - Harry Potter Sorting Hat"
+  },
+  {
+   "id": 1525928759,
+   "start": "2026-12-05T07:23:41Z",
+   "end": "2026-12-05T09:53:04Z",
+   "status": "finished",
+   "grams": 19.67,
+   "filaments": [
+    {
+     "color": "#F7F3F0",
+     "type": "PLA",
+     "grams": 19.67
+    }
+   ],
+   "printer": "P2S",
+   "title": "Hogwarts Logo Christmas Tree Ornament"
+  },
+  {
    "id": 1521421280,
    "start": "2026-12-04T04:46:24Z",
    "end": "2026-12-04T06:40:43Z",
