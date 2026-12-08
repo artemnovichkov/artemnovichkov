@@ -2,6 +2,38 @@
  "schema": 1,
  "prints": [
   {
+   "id": 1538821433,
+   "start": "2026-12-08T02:58:54Z",
+   "end": "2026-12-08T03:10:37Z",
+   "status": "failed",
+   "grams": 72.68,
+   "filaments": [
+    {
+     "color": "#6F5034",
+     "type": "PLA",
+     "grams": 72.68
+    }
+   ],
+   "printer": "P2S",
+   "title": "for Tealight Candles - Cozy Pinecone Cottage"
+  },
+  {
+   "id": 1536198441,
+   "start": "2026-12-07T14:46:34Z",
+   "end": "2026-12-07T17:45:34Z",
+   "status": "finished",
+   "grams": 66.91,
+   "filaments": [
+    {
+     "color": "#6F5034",
+     "type": "PLA",
+     "grams": 66.91
+    }
+   ],
+   "printer": "P2S",
+   "title": "for Tealight Candles - Cozy Pinecone Cottage"
+  },
+  {
    "id": 1531070377,
    "start": "2026-12-06T12:00:37Z",
    "end": "2026-12-06T14:59:43Z",
