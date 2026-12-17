@@ -2,6 +2,22 @@
  "schema": 1,
  "prints": [
   {
+   "id": 1579947112,
+   "start": "2026-12-17T05:49:12Z",
+   "end": "2026-12-17T07:19:42Z",
+   "status": "finished",
+   "grams": 52.31,
+   "filaments": [
+    {
+     "color": "#161616",
+     "type": "PLA",
+     "grams": 52.31
+    }
+   ],
+   "printer": "P2S",
+   "title": "Candlestick Holder"
+  },
+  {
    "id": 1577233310,
    "start": "2026-12-16T16:24:37Z",
    "end": "2026-12-16T17:56:31Z",

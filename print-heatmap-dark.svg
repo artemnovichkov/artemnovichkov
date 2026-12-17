@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="794" height="181" viewBox="0 0 794 181" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10">
 <style>.t{font-size:13px;font-weight:600}rect.c,rect.f{stroke-width:1}.bg{fill:#0d1117}text{fill:#8b949e}.t{fill:#e6edf3}rect.c{stroke:#ffffff0d}rect.f{stroke:#ffffff1a}rect.f.lo{stroke:#ffffffa0}.l0{fill:#161b22}.l1{fill:#7c2d12}.l2{fill:#c2410c}.l3{fill:#f97316}.l4{fill:#fdba74}</style>
 <rect class="bg" width="794" height="181" rx="6"/>
-<text class="t" x="42" y="20">229.9 h of printing in the last year · 161 prints · 7 failed · longest streak 13 d</text>
+<text class="t" x="42" y="20">231.4 h of printing in the last year · 162 prints · 7 failed · longest streak 13 d</text>
 <text x="8" y="63">Mon</text>
 <text x="8" y="91">Wed</text>
 <text x="8" y="119">Fri</text>
@@ -232,7 +232,7 @@
 <rect class="c l0" x="462" y="124" width="11" height="11" rx="2"><title>0.0 h on Jul 18, 2026</title></rect>
 <rect class="c l0" x="476" y="40" width="11" height="11" rx="2"><title>0.0 h on Jul 19, 2026</title></rect>
 <rect class="c l0" x="476" y="54" width="11" height="11" rx="2"><title>0.0 h on Jul 20, 2026</title></rect>
-<rect class="c l2" x="476" y="68" width="11" height="11" rx="2"><title>3.2 h on Jul 21, 2026 · 0.2mm layer, 3 walls, 15% infill</title></rect>
+<rect class="c l3" x="476" y="68" width="11" height="11" rx="2"><title>3.2 h on Jul 21, 2026 · 0.2mm layer, 3 walls, 15% infill</title></rect>
 <rect class="c l1" x="476" y="82" width="11" height="11" rx="2"><title>0.7 h on Jul 22, 2026 · 0.28mm layer, 2 walls, 15% infill</title></rect>
 <rect class="c l0" x="476" y="96" width="11" height="11" rx="2"><title>0.0 h on Jul 23, 2026</title></rect>
 <rect class="c l1" x="476" y="110" width="11" height="11" rx="2"><title>1.5 h on Jul 24, 2026 · Case plus for DJI neo 2 - X, P, A Series</title></rect>
@@ -286,7 +286,7 @@
 <rect class="c l0" x="574" y="68" width="11" height="11" rx="2"><title>0.0 h on Sep 8, 2026</title></rect>
 <rect class="c l0" x="574" y="82" width="11" height="11" rx="2"><title>0.0 h on Sep 9, 2026</title></rect>
 <rect class="c l0" x="574" y="96" width="11" height="11" rx="2"><title>0.0 h on Sep 10, 2026</title></rect>
-<rect class="c l1" x="574" y="110" width="11" height="11" rx="2"><title>1.9 h on Sep 11, 2026 · No-Slip Bed Sheet Lock</title></rect>
+<rect class="c l2" x="574" y="110" width="11" height="11" rx="2"><title>1.9 h on Sep 11, 2026 · No-Slip Bed Sheet Lock</title></rect>
 <rect class="c l0" x="574" y="124" width="11" height="11" rx="2"><title>0.0 h on Sep 12, 2026</title></rect>
 <rect class="c l2" x="588" y="40" width="11" height="11" rx="2"><title>3.2 h on Sep 13, 2026 · iPhone Ultra - Multicolor (Final Model)</title></rect>
 <rect class="c l0" x="588" y="54" width="11" height="11" rx="2"><title>0.0 h on Sep 14, 2026</title></rect>
@@ -324,7 +324,7 @@
 <rect class="c l4" x="644" y="96" width="11" height="11" rx="2"><title>9.5 h on Oct 15, 2026 · penglai-lid, penglai-plate3, bowl-white-pla, incense-seal-clock</title></rect>
 <rect class="c l3" x="644" y="110" width="11" height="11" rx="2"><title>3.3 h on Oct 16, 2026 · pumpkin-test, halloween-pumpkins, flow_rate_fine_calib_mode, flow_rate_coarse_calib_mode, auto_pa_line_calib_mode, ShadowSays_Halloween_pumpkins</title></rect>
 <rect class="c l1" x="644" y="124" width="11" height="11" rx="2"><title>0.6 h on Oct 17, 2026 · pumpkins-3</title></rect>
-<rect class="c l3" x="658" y="40" width="11" height="11" rx="2"><title>5.2 h on Oct 18, 2026 · mask_face_P2S.gcode, 0.2mm layer, 2 walls, 15% infill</title></rect>
+<rect class="c l4" x="658" y="40" width="11" height="11" rx="2"><title>5.2 h on Oct 18, 2026 · mask_face_P2S.gcode, 0.2mm layer, 2 walls, 15% infill</title></rect>
 <rect class="c l3" x="658" y="54" width="11" height="11" rx="2"><title>3.2 h on Oct 19, 2026 · mario-plate.gcode, fit-test.stl, nose_tip_P2S.gcode, nose_base_P2S.gcode</title></rect>
 <rect class="c l3" x="658" y="68" width="11" height="11" rx="2"><title>4.7 h on Oct 20, 2026 · dt-test, key-test, kindle-typewriter, fit-test-5-pw6.stl, fit-test-3</title></rect>
 <rect class="c l2" x="658" y="82" width="11" height="11" rx="2"><title>3.1 h on Oct 21, 2026 · kindle-typewriter, dt-test</title></rect>
@@ -386,7 +386,8 @@
 <rect class="c l0" x="770" y="54" width="11" height="11" rx="2"><title>0.0 h on Dec 14, 2026</title></rect>
 <rect class="c l0" x="770" y="68" width="11" height="11" rx="2"><title>0.0 h on Dec 15, 2026</title></rect>
 <rect class="c l1" x="770" y="82" width="11" height="11" rx="2"><title>1.5 h on Dec 16, 2026 · Candlestick Holder</title></rect>
-<rect class="c l0" x="770" y="96" width="11" height="11" rx="2"><title>0.0 h on Dec 17, 2026</title></rect>
+<rect class="c l1" x="770" y="96" width="11" height="11" rx="2"><title>1.5 h on Dec 17, 2026 · Candlestick Holder</title></rect>
+<rect class="c l0" x="770" y="110" width="11" height="11" rx="2"><title>0.0 h on Dec 18, 2026</title></rect>
 <rect class="c l0" x="42" y="141" width="11" height="5" rx="1.5"/>
 <rect class="c l0" x="56" y="141" width="11" height="5" rx="1.5"/>
 <rect class="c l0" x="70" y="141" width="11" height="5" rx="1.5"/>
@@ -453,5 +454,5 @@
 <text x="130" y="167">Beige 14%</text>
 <rect class="f" x="192" y="159" width="9" height="9" rx="2" fill="#FF671F"/>
 <text x="205" y="167">Orange 12%</text>
-<text x="277" y="167">· Current streak 1 d</text>
+<text x="277" y="167">· Current streak 2 d</text>
 </svg>
