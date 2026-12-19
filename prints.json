@@ -2,6 +2,22 @@
  "schema": 1,
  "prints": [
   {
+   "id": 1589206695,
+   "start": "2026-12-19T08:18:36Z",
+   "end": "2026-12-19T14:42:45Z",
+   "status": "failed",
+   "grams": 130.93,
+   "filaments": [
+    {
+     "color": "#CBC6B8",
+     "type": "PLA",
+     "grams": 130.93
+    }
+   ],
+   "printer": "P2S",
+   "title": "santa_claus_ornament_3d_model"
+  },
+  {
    "id": 1579947112,
    "start": "2026-12-17T05:49:12Z",
    "end": "2026-12-17T07:19:42Z",
