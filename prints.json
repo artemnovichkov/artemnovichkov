@@ -2,6 +2,22 @@
  "schema": 1,
  "prints": [
   {
+   "id": 1618741551,
+   "start": "2026-12-25T14:11:10Z",
+   "end": "2026-12-25T17:04:40Z",
+   "status": "finished",
+   "grams": 93.23,
+   "filaments": [
+    {
+     "color": "#76D9F4",
+     "type": "PLA",
+     "grams": 93.23
+    }
+   ],
+   "printer": "P2S",
+   "title": "Stimmungsvolle Weihnachtsfiguren"
+  },
+  {
    "id": 1589206695,
    "start": "2026-12-19T08:18:36Z",
    "end": "2026-12-19T14:42:45Z",
