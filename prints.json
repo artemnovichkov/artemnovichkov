@@ -2,6 +2,38 @@
  "schema": 1,
  "prints": [
   {
+   "id": 1622370607,
+   "start": "2026-12-26T08:33:40Z",
+   "end": "2026-12-26T14:53:08Z",
+   "status": "finished",
+   "grams": 205.28,
+   "filaments": [
+    {
+     "color": "#CBC6B8",
+     "type": "PLA",
+     "grams": 205.28
+    }
+   ],
+   "printer": "P2S",
+   "title": "santa-tealight-37.8-two-v2"
+  },
+  {
+   "id": 1622227017,
+   "start": "2026-12-26T07:30:10Z",
+   "end": "2026-12-26T07:52:43Z",
+   "status": "finished",
+   "grams": 12.53,
+   "filaments": [
+    {
+     "color": "#F2F2F2",
+     "type": "PLA",
+     "grams": 12.53
+    }
+   ],
+   "printer": "P2S",
+   "title": "tealight-fit-test"
+  },
+  {
    "id": 1618741551,
    "start": "2026-12-25T14:11:10Z",
    "end": "2026-12-25T17:04:40Z",
