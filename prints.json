@@ -2,6 +2,38 @@
  "schema": 1,
  "prints": [
   {
+   "id": 1629164868,
+   "start": "2026-12-27T16:08:32Z",
+   "end": "2026-12-27T17:12:01Z",
+   "status": "finished",
+   "grams": 17.08,
+   "filaments": [
+    {
+     "color": "#CBC6B8",
+     "type": "PLA",
+     "grams": 17.08
+    }
+   ],
+   "printer": "P2S",
+   "title": "tutto"
+  },
+  {
+   "id": 1628191160,
+   "start": "2026-12-27T12:26:59Z",
+   "end": "2026-12-27T13:46:57Z",
+   "status": "finished",
+   "grams": 29.81,
+   "filaments": [
+    {
+     "color": "#F55A74",
+     "type": "PLA",
+     "grams": 29.81
+    }
+   ],
+   "printer": "P2S",
+   "title": "tutto"
+  },
+  {
    "id": 1622370607,
    "start": "2026-12-26T08:33:40Z",
    "end": "2026-12-26T14:53:08Z",
