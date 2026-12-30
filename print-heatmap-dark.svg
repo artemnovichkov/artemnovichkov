@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="794" height="181" viewBox="0 0 794 181" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10">
 <style>.t{font-size:13px;font-weight:600}rect.c,rect.f{stroke-width:1}.bg{fill:#0d1117}text{fill:#8b949e}.t{fill:#e6edf3}rect.c{stroke:#ffffff0d}rect.f{stroke:#ffffff1a}rect.f.lo{stroke:#ffffffa0}.l0{fill:#161b22}.l1{fill:#7c2d12}.l2{fill:#c2410c}.l3{fill:#f97316}.l4{fill:#fdba74}</style>
 <rect class="bg" width="794" height="181" rx="6"/>
-<text class="t" x="42" y="20">246.5 h of printing in the last year · 168 prints · 8 failed · longest streak 13 d</text>
+<text class="t" x="42" y="20">249.7 h of printing in the last year · 171 prints · 8 failed · longest streak 13 d</text>
 <text x="8" y="63">Mon</text>
 <text x="8" y="91">Wed</text>
 <text x="8" y="119">Fri</text>
@@ -383,7 +383,8 @@
 <rect class="c l4" x="756" y="124" width="11" height="11" rx="2"><title>6.7 h on Dec 26, 2026 · santa-tealight-37.8-two-v2, tealight-fit-test</title></rect>
 <rect class="c l2" x="770" y="40" width="11" height="11" rx="2"><title>2.4 h on Dec 27, 2026 · tutto</title></rect>
 <rect class="c l2" x="770" y="54" width="11" height="11" rx="2"><title>3.1 h on Dec 28, 2026 · Octofloyd</title></rect>
-<rect class="c l0" x="770" y="68" width="11" height="11" rx="2"><title>0.0 h on Dec 29, 2026</title></rect>
+<rect class="c l2" x="770" y="68" width="11" height="11" rx="2"><title>3.1 h on Dec 29, 2026 · 2020_67_headband, camicia_bobina_media(2)</title></rect>
+<rect class="c l0" x="770" y="82" width="11" height="11" rx="2"><title>0.0 h on Dec 30, 2026</title></rect>
 <rect class="c l0" x="42" y="141" width="11" height="5" rx="1.5"/>
 <rect class="c l0" x="56" y="141" width="11" height="5" rx="1.5"/>
 <rect class="c l0" x="70" y="141" width="11" height="5" rx="1.5"/>
@@ -436,7 +437,7 @@
 <rect class="f" x="728" y="141" width="11" height="5" rx="1.5" fill="#6F5034"/>
 <rect class="f" x="742" y="141" width="11" height="5" rx="1.5" fill="#161616"/>
 <rect class="f hi" x="756" y="141" width="11" height="5" rx="1.5" fill="#CBC6B8"/>
-<rect class="f" x="770" y="141" width="11" height="5" rx="1.5" fill="#BCBCBC"/>
+<rect class="f" x="770" y="141" width="11" height="5" rx="1.5" fill="#F55A74"/>
 <text x="626" y="167">Less</text>
 <rect class="c l0" x="654" y="158" width="11" height="11" rx="2"/>
 <rect class="c l1" x="668" y="158" width="11" height="11" rx="2"/>
@@ -450,5 +451,5 @@
 <text x="130" y="167">White 13%</text>
 <rect class="f" x="192" y="159" width="9" height="9" rx="2" fill="#FF671F"/>
 <text x="205" y="167">Orange 11%</text>
-<text x="277" y="167">· Current streak 4 d</text>
+<text x="277" y="167">· Current streak 5 d</text>
 </svg>
